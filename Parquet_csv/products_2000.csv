@@ -1,0 +1,2001 @@
+id,product,category,price,stock
+1,Laptop,Electronics,60314,36
+2,Headphones,Electronics,2741,109
+3,Laptop,Electronics,46061,7
+4,Cricket Bat,Sports,1956,108
+5,Desk,Furniture,9839,2
+6,Desk,Furniture,8893,0
+7,Notebook,Stationery,84,0
+8,Marker,Stationery,90,138
+9,Monitor,Electronics,9978,93
+10,Cricket Bat,Sports,1947,0
+11,Bookshelf,Furniture,7165,26
+12,Kettle,Home Appliances,1668,42
+13,Marker,Stationery,71,19
+14,Cricket Bat,Sports,1825,119
+15,Kettle,Home Appliances,2033,143
+16,Bookshelf,Furniture,6823,59
+17,Keyboard,Electronics,1153,0
+18,Yoga Mat,Sports,620,118
+19,Bookshelf,Furniture,5135,138
+20,Folder,Stationery,174,57
+21,Desk,Furniture,7945,0
+22,Mouse,Electronics,525,109
+23,Football,Sports,859,120
+24,Yoga Mat,Sports,832,3
+25,Headphones,Electronics,2885,88
+26,Keyboard,Electronics,1169,68
+27,Cricket Bat,Sports,1806,0
+28,Pen,Stationery,17,139
+29,Football,Sports,936,29
+30,Marker,Stationery,72,146
+31,Laptop,Electronics,60102,137
+32,Table,Furniture,8511,43
+33,Folder,Stationery,178,52
+34,Folder,Stationery,180,113
+35,Dumbbell,Sports,1357,87
+36,Printer,Electronics,15324,2
+37,Headphones,Electronics,2631,9
+38,Notebook,Stationery,101,125
+39,Table,Furniture,8715,148
+40,Fan,Home Appliances,2562,49
+41,Laptop,Electronics,58498,106
+42,Mixer,Home Appliances,4812,26
+43,Monitor,Electronics,13095,28
+44,Table,Furniture,7009,109
+45,Bookshelf,Furniture,5910,20
+46,Mixer,Home Appliances,3691,4
+47,Mouse,Electronics,433,55
+48,Mixer,Home Appliances,3896,0
+49,Kettle,Home Appliances,1990,74
+50,Toaster,Home Appliances,1810,15
+51,Football,Sports,989,0
+52,Dumbbell,Sports,1602,41
+53,Printer,Electronics,12481,18
+54,Desk,Furniture,8056,64
+55,Football,Sports,943,150
+56,Yoga Mat,Sports,822,81
+57,Bookshelf,Furniture,5750,77
+58,Kettle,Home Appliances,1992,3
+59,Mixer,Home Appliances,3732,68
+60,Bookshelf,Furniture,6914,95
+61,Pen,Stationery,20,78
+62,Football,Sports,960,27
+63,Bookshelf,Furniture,5077,0
+64,Cricket Bat,Sports,1636,88
+65,Bookshelf,Furniture,6013,14
+66,Headphones,Electronics,2424,1
+67,Pen,Stationery,21,114
+68,Dumbbell,Sports,1639,0
+69,Chair,Furniture,3968,38
+70,Fan,Home Appliances,1878,11
+71,Pen,Stationery,21,91
+72,Dumbbell,Sports,1903,61
+73,Table,Furniture,9221,0
+74,Folder,Stationery,168,64
+75,Pen,Stationery,22,0
+76,Monitor,Electronics,10668,118
+77,Marker,Stationery,90,58
+78,Headphones,Electronics,2193,18
+79,Marker,Stationery,85,138
+80,Notebook,Stationery,85,46
+81,Yoga Mat,Sports,571,89
+82,Folder,Stationery,156,99
+83,Cricket Bat,Sports,1623,1
+84,Cricket Bat,Sports,1702,0
+85,Marker,Stationery,85,0
+86,Marker,Stationery,85,76
+87,Cricket Bat,Sports,1578,98
+88,Bookshelf,Furniture,5775,78
+89,Pen,Stationery,19,83
+90,Toaster,Home Appliances,2051,122
+91,Chair,Furniture,3197,86
+92,Mouse,Electronics,535,51
+93,Chair,Furniture,2865,19
+94,Toaster,Home Appliances,2424,99
+95,Toaster,Home Appliances,1885,2
+96,Monitor,Electronics,10650,133
+97,Mixer,Home Appliances,4603,32
+98,Fan,Home Appliances,2577,144
+99,Yoga Mat,Sports,826,130
+100,Toaster,Home Appliances,2434,122
+101,Kettle,Home Appliances,1871,71
+102,Dumbbell,Sports,1681,20
+103,Pen,Stationery,18,139
+104,Mouse,Electronics,430,40
+105,Chair,Furniture,3381,120
+106,Mixer,Home Appliances,3972,150
+107,Printer,Electronics,14282,0
+108,Marker,Stationery,88,108
+109,Cricket Bat,Sports,1792,125
+110,Monitor,Electronics,11213,104
+111,Desk,Furniture,11094,137
+112,Monitor,Electronics,12441,22
+113,Fan,Home Appliances,2638,67
+114,Kettle,Home Appliances,1504,98
+115,Folder,Stationery,135,0
+116,Headphones,Electronics,2539,90
+117,Chair,Furniture,3894,8
+118,Table,Furniture,9086,62
+119,Desk,Furniture,10144,56
+120,Kettle,Home Appliances,1881,0
+121,Football,Sports,1000,0
+122,Notebook,Stationery,103,148
+123,Toaster,Home Appliances,2471,63
+124,Headphones,Electronics,2772,31
+125,Football,Sports,845,95
+126,Printer,Electronics,15885,0
+127,Toaster,Home Appliances,1769,118
+128,Desk,Furniture,8269,70
+129,Dumbbell,Sports,1578,69
+130,Pen,Stationery,23,0
+131,Fan,Home Appliances,2530,98
+132,Notebook,Stationery,100,125
+133,Bookshelf,Furniture,6715,71
+134,Football,Sports,906,62
+135,Toaster,Home Appliances,2146,122
+136,Toaster,Home Appliances,2346,0
+137,Desk,Furniture,10229,149
+138,Folder,Stationery,153,141
+139,Marker,Stationery,86,65
+140,Chair,Furniture,3810,138
+141,Table,Furniture,7092,135
+142,Yoga Mat,Sports,835,76
+143,Bookshelf,Furniture,5231,0
+144,Cricket Bat,Sports,1638,142
+145,Pen,Stationery,21,27
+146,Printer,Electronics,13706,88
+147,Chair,Furniture,3153,30
+148,Monitor,Electronics,11960,14
+149,Table,Furniture,8996,22
+150,Chair,Furniture,3581,58
+151,Dumbbell,Sports,1568,110
+152,Notebook,Stationery,104,54
+153,Bookshelf,Furniture,6385,0
+154,Chair,Furniture,3019,121
+155,Notebook,Stationery,89,117
+156,Headphones,Electronics,2233,51
+157,Mixer,Home Appliances,4580,69
+158,Chair,Furniture,2883,146
+159,Folder,Stationery,127,104
+160,Folder,Stationery,146,111
+161,Marker,Stationery,65,148
+162,Football,Sports,1080,69
+163,Football,Sports,995,0
+164,Dumbbell,Sports,1866,150
+165,Toaster,Home Appliances,2494,105
+166,Marker,Stationery,85,85
+167,Toaster,Home Appliances,1922,141
+168,Monitor,Electronics,10023,30
+169,Mixer,Home Appliances,4784,106
+170,Mouse,Electronics,504,128
+171,Mixer,Home Appliances,3966,74
+172,Toaster,Home Appliances,1782,62
+173,Bookshelf,Furniture,6122,24
+174,Chair,Furniture,3446,0
+175,Desk,Furniture,11144,70
+176,Toaster,Home Appliances,2503,142
+177,Desk,Furniture,8324,35
+178,Keyboard,Electronics,1331,88
+179,Yoga Mat,Sports,790,77
+180,Dumbbell,Sports,1834,124
+181,Marker,Stationery,82,117
+182,Pen,Stationery,24,99
+183,Desk,Furniture,7766,98
+184,Fan,Home Appliances,2296,0
+185,Yoga Mat,Sports,804,113
+186,Printer,Electronics,17463,0
+187,Desk,Furniture,10910,20
+188,Kettle,Home Appliances,1590,21
+189,Folder,Stationery,177,125
+190,Football,Sports,942,74
+191,Chair,Furniture,3408,0
+192,Monitor,Electronics,10399,8
+193,Keyboard,Electronics,1342,96
+194,Fan,Home Appliances,2065,47
+195,Table,Furniture,6653,62
+196,Fan,Home Appliances,2054,118
+197,Notebook,Stationery,116,74
+198,Cricket Bat,Sports,1493,77
+199,Kettle,Home Appliances,1671,99
+200,Mixer,Home Appliances,4027,148
+201,Marker,Stationery,65,102
+202,Notebook,Stationery,103,13
+203,Dumbbell,Sports,1813,59
+204,Yoga Mat,Sports,621,65
+205,Chair,Furniture,4065,80
+206,Mixer,Home Appliances,4643,24
+207,Marker,Stationery,88,0
+208,Bookshelf,Furniture,6074,43
+209,Folder,Stationery,178,87
+210,Monitor,Electronics,14222,0
+211,Desk,Furniture,11276,94
+212,Monitor,Electronics,9667,117
+213,Marker,Stationery,83,96
+214,Headphones,Electronics,2234,0
+215,Yoga Mat,Sports,816,17
+216,Kettle,Home Appliances,1801,0
+217,Laptop,Electronics,50696,25
+218,Table,Furniture,7644,139
+219,Fan,Home Appliances,2655,126
+220,Dumbbell,Sports,1881,95
+221,Desk,Furniture,9290,93
+222,Headphones,Electronics,2367,92
+223,Monitor,Electronics,10924,117
+224,Headphones,Electronics,2212,6
+225,Keyboard,Electronics,1077,0
+226,Cricket Bat,Sports,1489,54
+227,Cricket Bat,Sports,2025,38
+228,Football,Sports,820,34
+229,Yoga Mat,Sports,784,0
+230,Mouse,Electronics,403,61
+231,Yoga Mat,Sports,564,33
+232,Mixer,Home Appliances,4942,93
+233,Football,Sports,883,12
+234,Yoga Mat,Sports,688,16
+235,Toaster,Home Appliances,2038,0
+236,Mixer,Home Appliances,5219,38
+237,Mouse,Electronics,455,141
+238,Folder,Stationery,180,117
+239,Dumbbell,Sports,1343,142
+240,Desk,Furniture,9316,87
+241,Toaster,Home Appliances,2029,0
+242,Kettle,Home Appliances,1812,40
+243,Mixer,Home Appliances,3764,0
+244,Mixer,Home Appliances,4940,34
+245,Football,Sports,931,85
+246,Monitor,Electronics,11297,109
+247,Keyboard,Electronics,1248,148
+248,Cricket Bat,Sports,1551,28
+249,Marker,Stationery,68,58
+250,Mixer,Home Appliances,4696,69
+251,Mouse,Electronics,455,87
+252,Notebook,Stationery,87,0
+253,Mixer,Home Appliances,3855,8
+254,Headphones,Electronics,2530,117
+255,Pen,Stationery,19,146
+256,Football,Sports,1038,0
+257,Football,Sports,963,109
+258,Toaster,Home Appliances,2028,132
+259,Keyboard,Electronics,1166,125
+260,Yoga Mat,Sports,573,15
+261,Mouse,Electronics,460,36
+262,Marker,Stationery,74,0
+263,Fan,Home Appliances,1959,59
+264,Yoga Mat,Sports,580,11
+265,Mixer,Home Appliances,4428,0
+266,Folder,Stationery,154,107
+267,Notebook,Stationery,96,44
+268,Dumbbell,Sports,1812,23
+269,Mixer,Home Appliances,4038,135
+270,Monitor,Electronics,13779,57
+271,Pen,Stationery,17,136
+272,Cricket Bat,Sports,2092,38
+273,Chair,Furniture,3005,40
+274,Mouse,Electronics,590,119
+275,Dumbbell,Sports,1716,83
+276,Pen,Stationery,20,78
+277,Notebook,Stationery,94,0
+278,Toaster,Home Appliances,1712,74
+279,Headphones,Electronics,2864,130
+280,Toaster,Home Appliances,2167,11
+281,Fan,Home Appliances,2136,39
+282,Monitor,Electronics,10097,88
+283,Printer,Electronics,15877,0
+284,Toaster,Home Appliances,2120,94
+285,Marker,Stationery,76,14
+286,Notebook,Stationery,93,99
+287,Marker,Stationery,87,39
+288,Notebook,Stationery,103,0
+289,Marker,Stationery,95,101
+290,Chair,Furniture,3233,85
+291,Chair,Furniture,3704,93
+292,Keyboard,Electronics,1108,88
+293,Fan,Home Appliances,2048,0
+294,Keyboard,Electronics,1365,0
+295,Football,Sports,958,34
+296,Dumbbell,Sports,1379,43
+297,Mixer,Home Appliances,4340,61
+298,Kettle,Home Appliances,1872,60
+299,Cricket Bat,Sports,1663,121
+300,Bookshelf,Furniture,6428,113
+301,Kettle,Home Appliances,1889,108
+302,Table,Furniture,8964,0
+303,Notebook,Stationery,106,142
+304,Headphones,Electronics,2846,73
+305,Mouse,Electronics,455,38
+306,Mixer,Home Appliances,5304,116
+307,Notebook,Stationery,97,96
+308,Desk,Furniture,11379,8
+309,Notebook,Stationery,114,38
+310,Chair,Furniture,3202,36
+311,Toaster,Home Appliances,2197,5
+312,Pen,Stationery,23,136
+313,Mixer,Home Appliances,4997,32
+314,Mouse,Electronics,484,118
+315,Laptop,Electronics,62407,138
+316,Headphones,Electronics,2515,37
+317,Folder,Stationery,120,147
+318,Fan,Home Appliances,2451,0
+319,Notebook,Stationery,118,130
+320,Football,Sports,861,100
+321,Marker,Stationery,88,18
+322,Pen,Stationery,22,149
+323,Pen,Stationery,16,45
+324,Toaster,Home Appliances,2211,17
+325,Mixer,Home Appliances,4128,0
+326,Chair,Furniture,3242,102
+327,Dumbbell,Sports,1442,49
+328,Marker,Stationery,92,0
+329,Marker,Stationery,68,103
+330,Toaster,Home Appliances,1965,128
+331,Marker,Stationery,90,21
+332,Fan,Home Appliances,2342,21
+333,Marker,Stationery,74,110
+334,Desk,Furniture,8936,0
+335,Folder,Stationery,136,15
+336,Headphones,Electronics,2638,41
+337,Mouse,Electronics,570,113
+338,Mouse,Electronics,413,94
+339,Folder,Stationery,177,0
+340,Desk,Furniture,11206,20
+341,Cricket Bat,Sports,1821,72
+342,Chair,Furniture,2836,133
+343,Mixer,Home Appliances,4071,115
+344,Bookshelf,Furniture,6466,52
+345,Mouse,Electronics,571,114
+346,Headphones,Electronics,2968,89
+347,Printer,Electronics,15253,41
+348,Bookshelf,Furniture,6021,0
+349,Table,Furniture,7158,93
+350,Yoga Mat,Sports,691,34
+351,Football,Sports,744,123
+352,Dumbbell,Sports,1772,19
+353,Bookshelf,Furniture,6342,133
+354,Pen,Stationery,23,47
+355,Desk,Furniture,9511,32
+356,Cricket Bat,Sports,1659,0
+357,Bookshelf,Furniture,7074,73
+358,Keyboard,Electronics,1054,71
+359,Bookshelf,Furniture,6275,0
+360,Table,Furniture,6948,87
+361,Football,Sports,1017,0
+362,Headphones,Electronics,2771,54
+363,Dumbbell,Sports,1676,0
+364,Yoga Mat,Sports,740,63
+365,Kettle,Home Appliances,1668,41
+366,Toaster,Home Appliances,2087,37
+367,Marker,Stationery,87,103
+368,Bookshelf,Furniture,6036,0
+369,Desk,Furniture,8066,37
+370,Laptop,Electronics,50385,108
+371,Table,Furniture,9003,81
+372,Table,Furniture,7994,128
+373,Folder,Stationery,121,130
+374,Fan,Home Appliances,2038,13
+375,Folder,Stationery,156,121
+376,Notebook,Stationery,114,68
+377,Folder,Stationery,142,146
+378,Cricket Bat,Sports,1701,99
+379,Dumbbell,Sports,1769,31
+380,Chair,Furniture,3351,87
+381,Yoga Mat,Sports,771,131
+382,Mixer,Home Appliances,3682,0
+383,Folder,Stationery,151,0
+384,Cricket Bat,Sports,1676,42
+385,Kettle,Home Appliances,1764,131
+386,Dumbbell,Sports,1734,5
+387,Marker,Stationery,86,150
+388,Notebook,Stationery,104,149
+389,Cricket Bat,Sports,1959,44
+390,Dumbbell,Sports,1375,9
+391,Football,Sports,789,108
+392,Desk,Furniture,10224,121
+393,Headphones,Electronics,2138,84
+394,Toaster,Home Appliances,1944,0
+395,Yoga Mat,Sports,713,68
+396,Dumbbell,Sports,1403,143
+397,Pen,Stationery,24,74
+398,Desk,Furniture,8805,71
+399,Notebook,Stationery,103,102
+400,Pen,Stationery,18,21
+401,Folder,Stationery,159,55
+402,Bookshelf,Furniture,7039,36
+403,Printer,Electronics,16445,13
+404,Cricket Bat,Sports,1899,0
+405,Kettle,Home Appliances,1848,0
+406,Chair,Furniture,4150,41
+407,Toaster,Home Appliances,2081,74
+408,Marker,Stationery,85,23
+409,Cricket Bat,Sports,1825,10
+410,Desk,Furniture,10953,0
+411,Monitor,Electronics,13382,75
+412,Laptop,Electronics,50565,86
+413,Folder,Stationery,179,127
+414,Desk,Furniture,8637,85
+415,Desk,Furniture,10063,4
+416,Marker,Stationery,82,45
+417,Dumbbell,Sports,1809,23
+418,Mixer,Home Appliances,3933,0
+419,Pen,Stationery,16,115
+420,Marker,Stationery,74,3
+421,Marker,Stationery,86,0
+422,Monitor,Electronics,11073,129
+423,Notebook,Stationery,106,95
+424,Cricket Bat,Sports,1598,0
+425,Desk,Furniture,10441,107
+426,Dumbbell,Sports,1765,56
+427,Chair,Furniture,3536,93
+428,Printer,Electronics,12673,130
+429,Table,Furniture,6927,114
+430,Headphones,Electronics,2205,24
+431,Dumbbell,Sports,1798,132
+432,Toaster,Home Appliances,2154,79
+433,Monitor,Electronics,10821,0
+434,Chair,Furniture,2863,17
+435,Football,Sports,1056,0
+436,Mixer,Home Appliances,4117,0
+437,Desk,Furniture,9023,115
+438,Toaster,Home Appliances,1747,139
+439,Bookshelf,Furniture,5085,101
+440,Cricket Bat,Sports,1964,1
+441,Keyboard,Electronics,1182,109
+442,Dumbbell,Sports,1807,89
+443,Bookshelf,Furniture,5252,29
+444,Headphones,Electronics,2419,5
+445,Table,Furniture,6615,115
+446,Football,Sports,808,0
+447,Fan,Home Appliances,2337,15
+448,Bookshelf,Furniture,5362,148
+449,Marker,Stationery,72,134
+450,Desk,Furniture,8742,0
+451,Cricket Bat,Sports,1891,127
+452,Keyboard,Electronics,1412,135
+453,Folder,Stationery,144,48
+454,Dumbbell,Sports,1434,37
+455,Mixer,Home Appliances,4612,143
+456,Cricket Bat,Sports,1720,85
+457,Monitor,Electronics,13666,0
+458,Chair,Furniture,3176,11
+459,Mouse,Electronics,561,144
+460,Desk,Furniture,8394,78
+461,Mouse,Electronics,587,31
+462,Fan,Home Appliances,2480,102
+463,Bookshelf,Furniture,6661,137
+464,Marker,Stationery,72,128
+465,Mixer,Home Appliances,5045,82
+466,Bookshelf,Furniture,5551,0
+467,Table,Furniture,6452,150
+468,Dumbbell,Sports,1469,59
+469,Fan,Home Appliances,2299,87
+470,Folder,Stationery,178,126
+471,Fan,Home Appliances,2514,36
+472,Dumbbell,Sports,1398,16
+473,Football,Sports,1022,0
+474,Laptop,Electronics,53073,60
+475,Headphones,Electronics,2151,117
+476,Notebook,Stationery,105,124
+477,Mixer,Home Appliances,3612,4
+478,Printer,Electronics,16333,74
+479,Printer,Electronics,16879,46
+480,Laptop,Electronics,55536,135
+481,Marker,Stationery,73,96
+482,Toaster,Home Appliances,2155,58
+483,Notebook,Stationery,106,9
+484,Monitor,Electronics,11420,15
+485,Headphones,Electronics,2171,112
+486,Notebook,Stationery,116,59
+487,Desk,Furniture,8630,72
+488,Football,Sports,785,5
+489,Table,Furniture,8807,102
+490,Keyboard,Electronics,1038,100
+491,Yoga Mat,Sports,667,21
+492,Yoga Mat,Sports,575,20
+493,Folder,Stationery,178,70
+494,Toaster,Home Appliances,1872,97
+495,Fan,Home Appliances,2465,22
+496,Yoga Mat,Sports,783,22
+497,Pen,Stationery,19,40
+498,Kettle,Home Appliances,1605,0
+499,Folder,Stationery,142,34
+500,Mouse,Electronics,486,132
+501,Mixer,Home Appliances,3647,24
+502,Yoga Mat,Sports,802,0
+503,Toaster,Home Appliances,2335,144
+504,Table,Furniture,8593,0
+505,Marker,Stationery,73,0
+506,Desk,Furniture,8649,20
+507,Marker,Stationery,94,127
+508,Cricket Bat,Sports,1770,0
+509,Monitor,Electronics,11195,85
+510,Kettle,Home Appliances,1653,35
+511,Marker,Stationery,83,123
+512,Pen,Stationery,24,75
+513,Fan,Home Appliances,2140,101
+514,Notebook,Stationery,117,140
+515,Chair,Furniture,4134,54
+516,Kettle,Home Appliances,1925,0
+517,Toaster,Home Appliances,1797,65
+518,Desk,Furniture,10598,0
+519,Dumbbell,Sports,1653,108
+520,Football,Sports,1005,138
+521,Football,Sports,759,91
+522,Chair,Furniture,3589,103
+523,Folder,Stationery,126,0
+524,Table,Furniture,7826,129
+525,Bookshelf,Furniture,7194,76
+526,Mixer,Home Appliances,3809,37
+527,Marker,Stationery,75,134
+528,Kettle,Home Appliances,1684,116
+529,Notebook,Stationery,92,30
+530,Keyboard,Electronics,1271,43
+531,Table,Furniture,8166,110
+532,Fan,Home Appliances,2574,48
+533,Toaster,Home Appliances,1705,51
+534,Toaster,Home Appliances,2007,53
+535,Notebook,Stationery,103,138
+536,Bookshelf,Furniture,5582,68
+537,Kettle,Home Appliances,1766,30
+538,Marker,Stationery,91,77
+539,Football,Sports,962,62
+540,Notebook,Stationery,87,131
+541,Toaster,Home Appliances,2181,109
+542,Desk,Furniture,10015,45
+543,Cricket Bat,Sports,1793,0
+544,Folder,Stationery,157,3
+545,Fan,Home Appliances,2020,144
+546,Dumbbell,Sports,1542,114
+547,Fan,Home Appliances,1916,0
+548,Bookshelf,Furniture,4878,74
+549,Desk,Furniture,9749,127
+550,Football,Sports,926,140
+551,Notebook,Stationery,110,56
+552,Mixer,Home Appliances,4925,64
+553,Notebook,Stationery,98,23
+554,Mixer,Home Appliances,4996,90
+555,Dumbbell,Sports,1386,0
+556,Table,Furniture,8977,137
+557,Pen,Stationery,19,75
+558,Yoga Mat,Sports,827,25
+559,Desk,Furniture,11091,33
+560,Table,Furniture,6868,64
+561,Toaster,Home Appliances,1799,107
+562,Toaster,Home Appliances,1743,24
+563,Kettle,Home Appliances,1832,117
+564,Kettle,Home Appliances,1756,24
+565,Kettle,Home Appliances,1938,102
+566,Desk,Furniture,10734,83
+567,Marker,Stationery,82,0
+568,Kettle,Home Appliances,1968,12
+569,Headphones,Electronics,2784,32
+570,Desk,Furniture,9335,110
+571,Table,Furniture,9223,71
+572,Headphones,Electronics,2360,0
+573,Chair,Furniture,3355,60
+574,Mixer,Home Appliances,4867,0
+575,Mixer,Home Appliances,3839,114
+576,Laptop,Electronics,59303,109
+577,Desk,Furniture,7869,27
+578,Keyboard,Electronics,1136,98
+579,Table,Furniture,6619,43
+580,Kettle,Home Appliances,1851,39
+581,Toaster,Home Appliances,2402,0
+582,Mouse,Electronics,550,99
+583,Folder,Stationery,139,0
+584,Notebook,Stationery,90,73
+585,Headphones,Electronics,2876,131
+586,Desk,Furniture,8723,0
+587,Desk,Furniture,9066,19
+588,Football,Sports,1075,34
+589,Toaster,Home Appliances,1987,121
+590,Laptop,Electronics,56922,0
+591,Chair,Furniture,4092,102
+592,Yoga Mat,Sports,736,107
+593,Toaster,Home Appliances,1749,40
+594,Notebook,Stationery,92,53
+595,Bookshelf,Furniture,5738,17
+596,Folder,Stationery,164,15
+597,Chair,Furniture,4094,0
+598,Football,Sports,831,45
+599,Laptop,Electronics,59574,42
+600,Kettle,Home Appliances,1716,67
+601,Bookshelf,Furniture,5105,69
+602,Laptop,Electronics,51370,135
+603,Keyboard,Electronics,1302,20
+604,Toaster,Home Appliances,2109,0
+605,Cricket Bat,Sports,1705,27
+606,Football,Sports,802,12
+607,Mouse,Electronics,409,39
+608,Chair,Furniture,3574,108
+609,Bookshelf,Furniture,5396,82
+610,Notebook,Stationery,103,0
+611,Mouse,Electronics,445,12
+612,Mixer,Home Appliances,5179,80
+613,Notebook,Stationery,102,0
+614,Bookshelf,Furniture,6153,63
+615,Kettle,Home Appliances,1762,51
+616,Cricket Bat,Sports,1548,7
+617,Bookshelf,Furniture,6326,3
+618,Notebook,Stationery,110,79
+619,Mouse,Electronics,506,126
+620,Mouse,Electronics,542,0
+621,Desk,Furniture,10263,22
+622,Football,Sports,902,101
+623,Printer,Electronics,15407,34
+624,Bookshelf,Furniture,5426,101
+625,Marker,Stationery,78,52
+626,Chair,Furniture,3018,0
+627,Kettle,Home Appliances,1636,54
+628,Kettle,Home Appliances,1675,24
+629,Bookshelf,Furniture,6783,11
+630,Bookshelf,Furniture,5156,92
+631,Mixer,Home Appliances,4819,45
+632,Monitor,Electronics,13702,141
+633,Chair,Furniture,3447,36
+634,Laptop,Electronics,45357,57
+635,Table,Furniture,9036,22
+636,Yoga Mat,Sports,817,0
+637,Mouse,Electronics,580,33
+638,Keyboard,Electronics,1019,13
+639,Desk,Furniture,10722,8
+640,Toaster,Home Appliances,1825,48
+641,Marker,Stationery,78,0
+642,Cricket Bat,Sports,1906,141
+643,Mixer,Home Appliances,3758,108
+644,Table,Furniture,8418,5
+645,Kettle,Home Appliances,1686,89
+646,Yoga Mat,Sports,669,0
+647,Pen,Stationery,16,72
+648,Monitor,Electronics,12141,60
+649,Chair,Furniture,3147,137
+650,Mouse,Electronics,515,100
+651,Pen,Stationery,17,92
+652,Football,Sports,973,146
+653,Cricket Bat,Sports,1845,127
+654,Yoga Mat,Sports,609,0
+655,Mouse,Electronics,520,0
+656,Mixer,Home Appliances,4197,34
+657,Pen,Stationery,23,83
+658,Laptop,Electronics,47250,37
+659,Printer,Electronics,17164,96
+660,Mixer,Home Appliances,4206,41
+661,Toaster,Home Appliances,2225,0
+662,Yoga Mat,Sports,623,45
+663,Kettle,Home Appliances,1859,46
+664,Headphones,Electronics,2949,146
+665,Mouse,Electronics,520,57
+666,Football,Sports,1057,0
+667,Mouse,Electronics,469,23
+668,Folder,Stationery,121,18
+669,Marker,Stationery,89,13
+670,Toaster,Home Appliances,2295,106
+671,Toaster,Home Appliances,1975,123
+672,Cricket Bat,Sports,1557,0
+673,Keyboard,Electronics,970,27
+674,Keyboard,Electronics,1042,20
+675,Football,Sports,842,124
+676,Monitor,Electronics,14124,0
+677,Fan,Home Appliances,1889,49
+678,Kettle,Home Appliances,1809,25
+679,Monitor,Electronics,12344,40
+680,Keyboard,Electronics,962,0
+681,Dumbbell,Sports,1408,0
+682,Bookshelf,Furniture,7145,30
+683,Folder,Stationery,148,68
+684,Headphones,Electronics,2544,98
+685,Pen,Stationery,20,120
+686,Pen,Stationery,23,39
+687,Laptop,Electronics,58699,106
+688,Cricket Bat,Sports,1839,134
+689,Toaster,Home Appliances,2161,77
+690,Monitor,Electronics,13933,129
+691,Cricket Bat,Sports,1527,45
+692,Table,Furniture,8987,0
+693,Mixer,Home Appliances,5379,38
+694,Yoga Mat,Sports,650,18
+695,Monitor,Electronics,12271,71
+696,Dumbbell,Sports,1867,0
+697,Dumbbell,Sports,1352,0
+698,Football,Sports,1053,26
+699,Marker,Stationery,92,125
+700,Dumbbell,Sports,1304,37
+701,Dumbbell,Sports,1305,85
+702,Chair,Furniture,3844,96
+703,Keyboard,Electronics,1352,72
+704,Mixer,Home Appliances,5350,77
+705,Kettle,Home Appliances,1543,23
+706,Desk,Furniture,8403,125
+707,Yoga Mat,Sports,790,41
+708,Keyboard,Electronics,1301,135
+709,Football,Sports,783,52
+710,Mouse,Electronics,407,0
+711,Pen,Stationery,18,130
+712,Mixer,Home Appliances,4826,126
+713,Dumbbell,Sports,1394,142
+714,Marker,Stationery,69,24
+715,Notebook,Stationery,95,0
+716,Cricket Bat,Sports,2057,53
+717,Folder,Stationery,151,3
+718,Fan,Home Appliances,2436,3
+719,Bookshelf,Furniture,6260,71
+720,Toaster,Home Appliances,2395,56
+721,Kettle,Home Appliances,1820,102
+722,Football,Sports,723,96
+723,Yoga Mat,Sports,644,0
+724,Keyboard,Electronics,1434,71
+725,Marker,Stationery,70,62
+726,Printer,Electronics,14425,36
+727,Headphones,Electronics,2497,108
+728,Toaster,Home Appliances,2299,147
+729,Bookshelf,Furniture,6544,137
+730,Kettle,Home Appliances,1705,143
+731,Bookshelf,Furniture,5034,0
+732,Pen,Stationery,24,23
+733,Bookshelf,Furniture,5336,108
+734,Marker,Stationery,72,31
+735,Mixer,Home Appliances,5160,19
+736,Fan,Home Appliances,2300,98
+737,Yoga Mat,Sports,676,39
+738,Table,Furniture,7497,118
+739,Bookshelf,Furniture,6870,21
+740,Kettle,Home Appliances,1789,0
+741,Laptop,Electronics,53945,44
+742,Cricket Bat,Sports,1792,23
+743,Desk,Furniture,10007,123
+744,Mixer,Home Appliances,3668,96
+745,Keyboard,Electronics,1323,5
+746,Headphones,Electronics,2734,89
+747,Pen,Stationery,17,79
+748,Chair,Furniture,3953,75
+749,Kettle,Home Appliances,1655,35
+750,Folder,Stationery,142,104
+751,Mouse,Electronics,445,55
+752,Printer,Electronics,15028,0
+753,Monitor,Electronics,13807,137
+754,Football,Sports,934,0
+755,Headphones,Electronics,2836,0
+756,Monitor,Electronics,11733,0
+757,Folder,Stationery,162,3
+758,Folder,Stationery,160,70
+759,Cricket Bat,Sports,1742,131
+760,Football,Sports,822,128
+761,Table,Furniture,8889,52
+762,Folder,Stationery,138,0
+763,Fan,Home Appliances,2473,61
+764,Laptop,Electronics,58776,147
+765,Fan,Home Appliances,2713,20
+766,Keyboard,Electronics,1269,76
+767,Folder,Stationery,123,11
+768,Marker,Stationery,90,30
+769,Laptop,Electronics,44213,0
+770,Bookshelf,Furniture,5658,69
+771,Keyboard,Electronics,1351,103
+772,Toaster,Home Appliances,1908,123
+773,Fan,Home Appliances,1944,16
+774,Chair,Furniture,3382,146
+775,Fan,Home Appliances,2402,8
+776,Desk,Furniture,11098,0
+777,Toaster,Home Appliances,1719,81
+778,Headphones,Electronics,2868,148
+779,Cricket Bat,Sports,2144,87
+780,Football,Sports,876,124
+781,Folder,Stationery,129,14
+782,Headphones,Electronics,2934,121
+783,Fan,Home Appliances,1909,62
+784,Marker,Stationery,66,97
+785,Fan,Home Appliances,1913,147
+786,Mixer,Home Appliances,5142,31
+787,Mixer,Home Appliances,3785,143
+788,Football,Sports,1017,78
+789,Cricket Bat,Sports,1911,88
+790,Notebook,Stationery,113,85
+791,Dumbbell,Sports,1739,116
+792,Laptop,Electronics,60705,88
+793,Marker,Stationery,82,28
+794,Mouse,Electronics,498,105
+795,Keyboard,Electronics,1253,101
+796,Desk,Furniture,10733,87
+797,Monitor,Electronics,9823,32
+798,Toaster,Home Appliances,2233,35
+799,Mixer,Home Appliances,4555,0
+800,Toaster,Home Appliances,2456,46
+801,Cricket Bat,Sports,1966,0
+802,Kettle,Home Appliances,1703,64
+803,Folder,Stationery,178,116
+804,Table,Furniture,7721,132
+805,Marker,Stationery,87,56
+806,Table,Furniture,8397,89
+807,Table,Furniture,8012,83
+808,Keyboard,Electronics,1230,107
+809,Yoga Mat,Sports,806,4
+810,Football,Sports,729,0
+811,Mouse,Electronics,453,74
+812,Pen,Stationery,23,76
+813,Chair,Furniture,3302,144
+814,Desk,Furniture,8503,74
+815,Monitor,Electronics,11460,81
+816,Football,Sports,725,114
+817,Bookshelf,Furniture,6612,51
+818,Bookshelf,Furniture,5877,20
+819,Table,Furniture,8752,0
+820,Monitor,Electronics,10940,42
+821,Yoga Mat,Sports,562,40
+822,Mouse,Electronics,586,78
+823,Kettle,Home Appliances,1410,135
+824,Table,Furniture,8066,41
+825,Toaster,Home Appliances,1757,55
+826,Marker,Stationery,76,136
+827,Mixer,Home Appliances,3806,62
+828,Cricket Bat,Sports,2130,83
+829,Mixer,Home Appliances,4295,73
+830,Printer,Electronics,16933,131
+831,Toaster,Home Appliances,1717,50
+832,Notebook,Stationery,118,0
+833,Football,Sports,946,55
+834,Mixer,Home Appliances,3970,112
+835,Headphones,Electronics,2686,0
+836,Notebook,Stationery,84,0
+837,Notebook,Stationery,103,67
+838,Toaster,Home Appliances,2059,81
+839,Monitor,Electronics,12832,17
+840,Football,Sports,972,0
+841,Football,Sports,824,23
+842,Folder,Stationery,143,8
+843,Fan,Home Appliances,2331,0
+844,Kettle,Home Appliances,2013,0
+845,Notebook,Stationery,102,32
+846,Laptop,Electronics,56600,141
+847,Keyboard,Electronics,1061,89
+848,Desk,Furniture,11041,37
+849,Table,Furniture,7107,50
+850,Mouse,Electronics,534,14
+851,Dumbbell,Sports,1693,0
+852,Keyboard,Electronics,1007,125
+853,Marker,Stationery,68,26
+854,Notebook,Stationery,116,116
+855,Marker,Stationery,86,0
+856,Yoga Mat,Sports,786,44
+857,Keyboard,Electronics,1078,112
+858,Marker,Stationery,68,123
+859,Toaster,Home Appliances,1981,142
+860,Mouse,Electronics,529,0
+861,Pen,Stationery,23,20
+862,Laptop,Electronics,62691,149
+863,Dumbbell,Sports,1772,10
+864,Yoga Mat,Sports,712,121
+865,Bookshelf,Furniture,5742,75
+866,Desk,Furniture,9504,0
+867,Notebook,Stationery,107,43
+868,Cricket Bat,Sports,1761,0
+869,Cricket Bat,Sports,1970,92
+870,Mouse,Electronics,552,68
+871,Pen,Stationery,16,93
+872,Toaster,Home Appliances,2451,11
+873,Notebook,Stationery,108,71
+874,Pen,Stationery,19,20
+875,Yoga Mat,Sports,665,133
+876,Kettle,Home Appliances,1916,124
+877,Football,Sports,901,0
+878,Table,Furniture,6647,55
+879,Table,Furniture,6904,31
+880,Desk,Furniture,10682,124
+881,Toaster,Home Appliances,1857,0
+882,Mixer,Home Appliances,4039,0
+883,Cricket Bat,Sports,1537,147
+884,Chair,Furniture,3033,133
+885,Mixer,Home Appliances,5181,73
+886,Mouse,Electronics,490,124
+887,Table,Furniture,9057,150
+888,Bookshelf,Furniture,5203,117
+889,Football,Sports,803,28
+890,Mouse,Electronics,505,108
+891,Chair,Furniture,3048,10
+892,Football,Sports,754,139
+893,Headphones,Electronics,2649,95
+894,Headphones,Electronics,2530,124
+895,Kettle,Home Appliances,1761,148
+896,Monitor,Electronics,10243,60
+897,Keyboard,Electronics,1247,66
+898,Chair,Furniture,3793,148
+899,Football,Sports,907,53
+900,Folder,Stationery,142,0
+901,Yoga Mat,Sports,633,145
+902,Marker,Stationery,96,53
+903,Toaster,Home Appliances,1830,124
+904,Marker,Stationery,82,102
+905,Chair,Furniture,3847,42
+906,Mouse,Electronics,502,141
+907,Football,Sports,778,2
+908,Mouse,Electronics,494,23
+909,Keyboard,Electronics,1066,0
+910,Headphones,Electronics,2384,134
+911,Notebook,Stationery,118,127
+912,Mixer,Home Appliances,3963,133
+913,Pen,Stationery,16,133
+914,Table,Furniture,8557,1
+915,Chair,Furniture,4196,91
+916,Toaster,Home Appliances,2172,18
+917,Printer,Electronics,13707,150
+918,Marker,Stationery,95,50
+919,Toaster,Home Appliances,2163,105
+920,Football,Sports,921,88
+921,Printer,Electronics,17740,148
+922,Folder,Stationery,178,63
+923,Folder,Stationery,161,8
+924,Mixer,Home Appliances,4064,57
+925,Bookshelf,Furniture,5790,138
+926,Headphones,Electronics,2832,24
+927,Kettle,Home Appliances,1412,122
+928,Marker,Stationery,71,47
+929,Desk,Furniture,10401,62
+930,Pen,Stationery,18,92
+931,Chair,Furniture,2968,0
+932,Mixer,Home Appliances,4976,11
+933,Kettle,Home Appliances,1782,148
+934,Folder,Stationery,131,131
+935,Folder,Stationery,133,14
+936,Dumbbell,Sports,1586,129
+937,Folder,Stationery,172,118
+938,Headphones,Electronics,2518,3
+939,Headphones,Electronics,2211,84
+940,Marker,Stationery,70,69
+941,Kettle,Home Appliances,1609,54
+942,Kettle,Home Appliances,1608,116
+943,Table,Furniture,9534,26
+944,Pen,Stationery,20,51
+945,Table,Furniture,7914,0
+946,Toaster,Home Appliances,1793,133
+947,Yoga Mat,Sports,780,144
+948,Football,Sports,863,16
+949,Bookshelf,Furniture,5944,116
+950,Marker,Stationery,76,66
+951,Notebook,Stationery,96,51
+952,Cricket Bat,Sports,2145,84
+953,Dumbbell,Sports,1776,21
+954,Kettle,Home Appliances,1675,43
+955,Folder,Stationery,158,19
+956,Mouse,Electronics,469,75
+957,Folder,Stationery,136,93
+958,Dumbbell,Sports,1545,6
+959,Table,Furniture,8518,21
+960,Table,Furniture,7671,0
+961,Mixer,Home Appliances,3647,22
+962,Keyboard,Electronics,1257,0
+963,Kettle,Home Appliances,1516,114
+964,Table,Furniture,8086,0
+965,Headphones,Electronics,2357,122
+966,Kettle,Home Appliances,1733,0
+967,Cricket Bat,Sports,1865,145
+968,Kettle,Home Appliances,1978,59
+969,Monitor,Electronics,11078,40
+970,Notebook,Stationery,80,35
+971,Marker,Stationery,79,0
+972,Toaster,Home Appliances,1932,75
+973,Cricket Bat,Sports,2014,49
+974,Toaster,Home Appliances,2012,0
+975,Toaster,Home Appliances,1865,0
+976,Bookshelf,Furniture,5483,69
+977,Fan,Home Appliances,2625,75
+978,Headphones,Electronics,2455,126
+979,Bookshelf,Furniture,4847,0
+980,Football,Sports,787,0
+981,Pen,Stationery,22,60
+982,Mouse,Electronics,403,108
+983,Folder,Stationery,180,9
+984,Notebook,Stationery,114,15
+985,Folder,Stationery,124,50
+986,Folder,Stationery,170,0
+987,Desk,Furniture,10531,9
+988,Desk,Furniture,10394,0
+989,Desk,Furniture,9079,83
+990,Chair,Furniture,3843,32
+991,Folder,Stationery,158,14
+992,Chair,Furniture,3130,4
+993,Bookshelf,Furniture,6203,63
+994,Laptop,Electronics,56784,40
+995,Notebook,Stationery,90,87
+996,Laptop,Electronics,51821,0
+997,Football,Sports,765,143
+998,Folder,Stationery,164,0
+999,Kettle,Home Appliances,1853,11
+1000,Toaster,Home Appliances,2150,126
+1001,Table,Furniture,8140,120
+1002,Pen,Stationery,17,0
+1003,Marker,Stationery,81,130
+1004,Fan,Home Appliances,2652,94
+1005,Cricket Bat,Sports,1671,0
+1006,Dumbbell,Sports,1402,142
+1007,Bookshelf,Furniture,5574,29
+1008,Printer,Electronics,15953,0
+1009,Table,Furniture,9195,125
+1010,Chair,Furniture,2845,100
+1011,Kettle,Home Appliances,1393,19
+1012,Mouse,Electronics,531,21
+1013,Mixer,Home Appliances,4250,107
+1014,Notebook,Stationery,113,11
+1015,Keyboard,Electronics,997,133
+1016,Laptop,Electronics,59954,49
+1017,Table,Furniture,8224,143
+1018,Dumbbell,Sports,1758,148
+1019,Folder,Stationery,162,27
+1020,Table,Furniture,8160,41
+1021,Dumbbell,Sports,1877,141
+1022,Marker,Stationery,77,83
+1023,Cricket Bat,Sports,1845,141
+1024,Marker,Stationery,95,102
+1025,Headphones,Electronics,2035,5
+1026,Cricket Bat,Sports,2155,77
+1027,Table,Furniture,9138,0
+1028,Pen,Stationery,17,40
+1029,Bookshelf,Furniture,5681,60
+1030,Marker,Stationery,67,56
+1031,Headphones,Electronics,2325,125
+1032,Football,Sports,934,148
+1033,Mixer,Home Appliances,5004,86
+1034,Folder,Stationery,145,59
+1035,Football,Sports,948,14
+1036,Notebook,Stationery,93,84
+1037,Cricket Bat,Sports,1550,101
+1038,Mixer,Home Appliances,4000,101
+1039,Table,Furniture,7476,13
+1040,Dumbbell,Sports,1448,112
+1041,Table,Furniture,7939,102
+1042,Cricket Bat,Sports,1844,135
+1043,Table,Furniture,6629,83
+1044,Football,Sports,761,94
+1045,Pen,Stationery,19,7
+1046,Pen,Stationery,24,114
+1047,Cricket Bat,Sports,1757,60
+1048,Bookshelf,Furniture,5174,22
+1049,Headphones,Electronics,2055,38
+1050,Notebook,Stationery,94,79
+1051,Toaster,Home Appliances,1699,138
+1052,Table,Furniture,8149,141
+1053,Fan,Home Appliances,2479,97
+1054,Football,Sports,812,0
+1055,Bookshelf,Furniture,4927,3
+1056,Monitor,Electronics,12770,93
+1057,Laptop,Electronics,50435,99
+1058,Desk,Furniture,9532,81
+1059,Mixer,Home Appliances,3936,118
+1060,Football,Sports,734,79
+1061,Folder,Stationery,144,0
+1062,Marker,Stationery,75,129
+1063,Notebook,Stationery,105,8
+1064,Yoga Mat,Sports,623,101
+1065,Chair,Furniture,3822,59
+1066,Fan,Home Appliances,2367,80
+1067,Yoga Mat,Sports,686,0
+1068,Table,Furniture,9160,135
+1069,Desk,Furniture,11384,38
+1070,Cricket Bat,Sports,1669,31
+1071,Bookshelf,Furniture,6815,0
+1072,Keyboard,Electronics,1382,106
+1073,Folder,Stationery,165,71
+1074,Table,Furniture,6742,69
+1075,Cricket Bat,Sports,1869,7
+1076,Notebook,Stationery,108,129
+1077,Dumbbell,Sports,1736,100
+1078,Toaster,Home Appliances,1796,9
+1079,Mixer,Home Appliances,5266,57
+1080,Table,Furniture,6612,113
+1081,Dumbbell,Sports,1720,64
+1082,Toaster,Home Appliances,2332,98
+1083,Folder,Stationery,157,138
+1084,Football,Sports,907,11
+1085,Desk,Furniture,11339,0
+1086,Mixer,Home Appliances,3942,78
+1087,Folder,Stationery,130,14
+1088,Cricket Bat,Sports,1774,24
+1089,Football,Sports,785,140
+1090,Desk,Furniture,9172,46
+1091,Fan,Home Appliances,2652,0
+1092,Pen,Stationery,22,0
+1093,Headphones,Electronics,2449,135
+1094,Fan,Home Appliances,2188,44
+1095,Pen,Stationery,17,0
+1096,Monitor,Electronics,11079,115
+1097,Pen,Stationery,17,0
+1098,Chair,Furniture,3672,118
+1099,Toaster,Home Appliances,2137,0
+1100,Fan,Home Appliances,2040,117
+1101,Toaster,Home Appliances,1747,63
+1102,Yoga Mat,Sports,734,54
+1103,Mouse,Electronics,430,10
+1104,Chair,Furniture,3734,77
+1105,Notebook,Stationery,82,46
+1106,Bookshelf,Furniture,6267,147
+1107,Cricket Bat,Sports,2136,93
+1108,Laptop,Electronics,60907,98
+1109,Monitor,Electronics,13648,0
+1110,Fan,Home Appliances,1952,85
+1111,Dumbbell,Sports,1616,15
+1112,Printer,Electronics,16378,23
+1113,Kettle,Home Appliances,1650,67
+1114,Yoga Mat,Sports,820,128
+1115,Dumbbell,Sports,1595,0
+1116,Cricket Bat,Sports,1950,1
+1117,Laptop,Electronics,54227,54
+1118,Dumbbell,Sports,1545,144
+1119,Chair,Furniture,3697,66
+1120,Keyboard,Electronics,1104,2
+1121,Headphones,Electronics,2333,146
+1122,Football,Sports,1020,87
+1123,Toaster,Home Appliances,2350,124
+1124,Desk,Furniture,10990,86
+1125,Toaster,Home Appliances,2459,0
+1126,Yoga Mat,Sports,718,143
+1127,Football,Sports,795,91
+1128,Mouse,Electronics,456,0
+1129,Fan,Home Appliances,2365,30
+1130,Marker,Stationery,87,23
+1131,Fan,Home Appliances,2182,78
+1132,Bookshelf,Furniture,5220,10
+1133,Chair,Furniture,3421,0
+1134,Fan,Home Appliances,2015,135
+1135,Marker,Stationery,69,133
+1136,Table,Furniture,8719,134
+1137,Laptop,Electronics,50842,0
+1138,Football,Sports,840,27
+1139,Yoga Mat,Sports,566,54
+1140,Pen,Stationery,18,82
+1141,Mixer,Home Appliances,4091,0
+1142,Laptop,Electronics,65083,27
+1143,Bookshelf,Furniture,6118,73
+1144,Cricket Bat,Sports,1563,87
+1145,Dumbbell,Sports,1312,0
+1146,Laptop,Electronics,52439,0
+1147,Fan,Home Appliances,2488,115
+1148,Yoga Mat,Sports,647,137
+1149,Monitor,Electronics,12325,0
+1150,Mixer,Home Appliances,4420,120
+1151,Fan,Home Appliances,2712,0
+1152,Yoga Mat,Sports,816,85
+1153,Folder,Stationery,149,0
+1154,Keyboard,Electronics,1190,73
+1155,Pen,Stationery,20,28
+1156,Notebook,Stationery,112,103
+1157,Dumbbell,Sports,1433,41
+1158,Toaster,Home Appliances,1735,111
+1159,Kettle,Home Appliances,1730,20
+1160,Dumbbell,Sports,1353,84
+1161,Football,Sports,1016,0
+1162,Mixer,Home Appliances,4677,98
+1163,Folder,Stationery,159,0
+1164,Table,Furniture,9239,1
+1165,Table,Furniture,7850,148
+1166,Fan,Home Appliances,2029,77
+1167,Yoga Mat,Sports,817,89
+1168,Printer,Electronics,12049,104
+1169,Bookshelf,Furniture,4950,14
+1170,Headphones,Electronics,2560,29
+1171,Notebook,Stationery,89,101
+1172,Folder,Stationery,144,55
+1173,Desk,Furniture,8128,93
+1174,Fan,Home Appliances,2105,33
+1175,Chair,Furniture,2900,0
+1176,Toaster,Home Appliances,2499,0
+1177,Desk,Furniture,10869,109
+1178,Cricket Bat,Sports,1767,116
+1179,Kettle,Home Appliances,1514,2
+1180,Dumbbell,Sports,1822,129
+1181,Folder,Stationery,176,9
+1182,Printer,Electronics,14900,149
+1183,Mixer,Home Appliances,3856,72
+1184,Mixer,Home Appliances,4542,63
+1185,Mixer,Home Appliances,4831,149
+1186,Notebook,Stationery,116,3
+1187,Toaster,Home Appliances,2111,85
+1188,Kettle,Home Appliances,2013,75
+1189,Chair,Furniture,3773,78
+1190,Yoga Mat,Sports,577,44
+1191,Football,Sports,956,7
+1192,Folder,Stationery,125,72
+1193,Pen,Stationery,21,66
+1194,Headphones,Electronics,2112,0
+1195,Cricket Bat,Sports,1915,45
+1196,Pen,Stationery,20,9
+1197,Notebook,Stationery,119,40
+1198,Toaster,Home Appliances,2327,113
+1199,Table,Furniture,8249,14
+1200,Notebook,Stationery,82,122
+1201,Folder,Stationery,165,137
+1202,Desk,Furniture,10197,68
+1203,Desk,Furniture,7645,115
+1204,Kettle,Home Appliances,2014,11
+1205,Printer,Electronics,15825,111
+1206,Yoga Mat,Sports,654,26
+1207,Folder,Stationery,148,62
+1208,Cricket Bat,Sports,1814,47
+1209,Notebook,Stationery,107,4
+1210,Mixer,Home Appliances,4545,90
+1211,Bookshelf,Furniture,5405,0
+1212,Football,Sports,740,56
+1213,Football,Sports,975,0
+1214,Cricket Bat,Sports,1711,145
+1215,Chair,Furniture,3774,120
+1216,Headphones,Electronics,2453,110
+1217,Marker,Stationery,69,0
+1218,Monitor,Electronics,11465,67
+1219,Pen,Stationery,20,52
+1220,Dumbbell,Sports,1394,37
+1221,Dumbbell,Sports,1420,114
+1222,Notebook,Stationery,81,0
+1223,Folder,Stationery,121,1
+1224,Headphones,Electronics,2390,0
+1225,Folder,Stationery,154,126
+1226,Toaster,Home Appliances,2019,18
+1227,Cricket Bat,Sports,1442,124
+1228,Printer,Electronics,15212,86
+1229,Folder,Stationery,123,24
+1230,Marker,Stationery,67,75
+1231,Table,Furniture,8174,49
+1232,Folder,Stationery,174,92
+1233,Mixer,Home Appliances,5193,49
+1234,Chair,Furniture,3070,62
+1235,Toaster,Home Appliances,1733,79
+1236,Toaster,Home Appliances,2492,0
+1237,Notebook,Stationery,94,104
+1238,Mouse,Electronics,561,118
+1239,Cricket Bat,Sports,1974,19
+1240,Headphones,Electronics,2142,121
+1241,Football,Sports,807,4
+1242,Chair,Furniture,4067,25
+1243,Fan,Home Appliances,2609,0
+1244,Laptop,Electronics,54937,57
+1245,Mouse,Electronics,485,103
+1246,Notebook,Stationery,119,36
+1247,Pen,Stationery,22,86
+1248,Laptop,Electronics,50026,44
+1249,Pen,Stationery,20,11
+1250,Chair,Furniture,3907,97
+1251,Chair,Furniture,4031,0
+1252,Mouse,Electronics,585,73
+1253,Toaster,Home Appliances,2262,70
+1254,Dumbbell,Sports,1544,10
+1255,Cricket Bat,Sports,1956,23
+1256,Marker,Stationery,77,50
+1257,Printer,Electronics,17861,139
+1258,Cricket Bat,Sports,1774,54
+1259,Notebook,Stationery,88,122
+1260,Fan,Home Appliances,1987,14
+1261,Marker,Stationery,71,117
+1262,Laptop,Electronics,60289,46
+1263,Chair,Furniture,3479,0
+1264,Desk,Furniture,9852,51
+1265,Pen,Stationery,22,26
+1266,Desk,Furniture,10906,57
+1267,Monitor,Electronics,12408,0
+1268,Fan,Home Appliances,2039,46
+1269,Kettle,Home Appliances,1453,92
+1270,Pen,Stationery,19,0
+1271,Football,Sports,821,0
+1272,Toaster,Home Appliances,2031,57
+1273,Pen,Stationery,22,44
+1274,Cricket Bat,Sports,1502,126
+1275,Desk,Furniture,10781,110
+1276,Table,Furniture,7447,39
+1277,Football,Sports,870,0
+1278,Mixer,Home Appliances,4366,26
+1279,Toaster,Home Appliances,1882,4
+1280,Fan,Home Appliances,1962,24
+1281,Monitor,Electronics,12811,0
+1282,Mixer,Home Appliances,5358,36
+1283,Fan,Home Appliances,2567,119
+1284,Headphones,Electronics,2071,86
+1285,Football,Sports,827,139
+1286,Cricket Bat,Sports,2007,0
+1287,Notebook,Stationery,101,94
+1288,Laptop,Electronics,52425,11
+1289,Marker,Stationery,70,18
+1290,Cricket Bat,Sports,1540,139
+1291,Headphones,Electronics,2478,149
+1292,Table,Furniture,7425,129
+1293,Kettle,Home Appliances,1397,116
+1294,Mixer,Home Appliances,4446,137
+1295,Folder,Stationery,157,17
+1296,Desk,Furniture,7932,46
+1297,Notebook,Stationery,84,38
+1298,Fan,Home Appliances,2645,6
+1299,Folder,Stationery,178,34
+1300,Kettle,Home Appliances,1646,6
+1301,Pen,Stationery,17,60
+1302,Yoga Mat,Sports,675,84
+1303,Toaster,Home Appliances,2065,79
+1304,Bookshelf,Furniture,5344,74
+1305,Mouse,Electronics,471,43
+1306,Cricket Bat,Sports,1953,45
+1307,Table,Furniture,7161,0
+1308,Pen,Stationery,20,53
+1309,Football,Sports,960,38
+1310,Folder,Stationery,152,0
+1311,Notebook,Stationery,117,128
+1312,Desk,Furniture,11126,0
+1313,Yoga Mat,Sports,741,75
+1314,Cricket Bat,Sports,2016,114
+1315,Notebook,Stationery,109,36
+1316,Football,Sports,831,57
+1317,Kettle,Home Appliances,1423,0
+1318,Table,Furniture,8900,51
+1319,Laptop,Electronics,55845,23
+1320,Dumbbell,Sports,1404,131
+1321,Headphones,Electronics,2361,0
+1322,Kettle,Home Appliances,1623,0
+1323,Marker,Stationery,74,144
+1324,Mouse,Electronics,546,107
+1325,Kettle,Home Appliances,1471,109
+1326,Fan,Home Appliances,2609,37
+1327,Bookshelf,Furniture,5939,86
+1328,Printer,Electronics,16537,0
+1329,Kettle,Home Appliances,1642,146
+1330,Table,Furniture,6995,142
+1331,Mixer,Home Appliances,5081,150
+1332,Folder,Stationery,154,7
+1333,Mouse,Electronics,453,121
+1334,Headphones,Electronics,2666,46
+1335,Fan,Home Appliances,1866,127
+1336,Printer,Electronics,16473,145
+1337,Kettle,Home Appliances,1787,31
+1338,Notebook,Stationery,114,0
+1339,Mouse,Electronics,464,35
+1340,Pen,Stationery,16,92
+1341,Keyboard,Electronics,1100,20
+1342,Cricket Bat,Sports,1992,25
+1343,Cricket Bat,Sports,1831,78
+1344,Marker,Stationery,67,37
+1345,Mouse,Electronics,504,125
+1346,Kettle,Home Appliances,1986,0
+1347,Table,Furniture,8011,144
+1348,Football,Sports,870,30
+1349,Chair,Furniture,3471,93
+1350,Desk,Furniture,10981,88
+1351,Bookshelf,Furniture,4869,57
+1352,Table,Furniture,8602,54
+1353,Chair,Furniture,3395,29
+1354,Laptop,Electronics,61043,11
+1355,Chair,Furniture,2846,16
+1356,Mixer,Home Appliances,5235,0
+1357,Notebook,Stationery,110,53
+1358,Cricket Bat,Sports,1573,24
+1359,Bookshelf,Furniture,7077,42
+1360,Cricket Bat,Sports,1804,0
+1361,Football,Sports,910,73
+1362,Chair,Furniture,4163,0
+1363,Desk,Furniture,8993,113
+1364,Mouse,Electronics,567,109
+1365,Table,Furniture,7704,81
+1366,Monitor,Electronics,10130,0
+1367,Marker,Stationery,82,0
+1368,Folder,Stationery,127,80
+1369,Fan,Home Appliances,2350,110
+1370,Chair,Furniture,4053,95
+1371,Chair,Furniture,4198,27
+1372,Toaster,Home Appliances,2119,31
+1373,Desk,Furniture,9122,27
+1374,Chair,Furniture,3309,52
+1375,Dumbbell,Sports,1359,128
+1376,Marker,Stationery,88,103
+1377,Folder,Stationery,160,125
+1378,Yoga Mat,Sports,601,32
+1379,Folder,Stationery,150,35
+1380,Laptop,Electronics,60232,128
+1381,Mouse,Electronics,477,40
+1382,Notebook,Stationery,110,134
+1383,Toaster,Home Appliances,1850,126
+1384,Yoga Mat,Sports,712,139
+1385,Football,Sports,1063,0
+1386,Mixer,Home Appliances,4291,97
+1387,Toaster,Home Appliances,1710,0
+1388,Pen,Stationery,20,0
+1389,Toaster,Home Appliances,2322,126
+1390,Dumbbell,Sports,1585,130
+1391,Monitor,Electronics,10864,97
+1392,Yoga Mat,Sports,775,16
+1393,Printer,Electronics,12271,90
+1394,Football,Sports,995,98
+1395,Monitor,Electronics,11257,90
+1396,Headphones,Electronics,2244,80
+1397,Football,Sports,1048,0
+1398,Notebook,Stationery,94,0
+1399,Notebook,Stationery,98,146
+1400,Dumbbell,Sports,1451,6
+1401,Folder,Stationery,154,26
+1402,Mixer,Home Appliances,4844,128
+1403,Yoga Mat,Sports,607,112
+1404,Desk,Furniture,10015,20
+1405,Cricket Bat,Sports,1647,0
+1406,Dumbbell,Sports,1795,24
+1407,Football,Sports,933,146
+1408,Dumbbell,Sports,1553,20
+1409,Marker,Stationery,78,52
+1410,Toaster,Home Appliances,1891,141
+1411,Chair,Furniture,3679,48
+1412,Dumbbell,Sports,1416,120
+1413,Folder,Stationery,176,16
+1414,Cricket Bat,Sports,1702,0
+1415,Bookshelf,Furniture,6826,17
+1416,Desk,Furniture,8614,42
+1417,Pen,Stationery,19,0
+1418,Chair,Furniture,3144,119
+1419,Toaster,Home Appliances,2034,52
+1420,Bookshelf,Furniture,5127,72
+1421,Cricket Bat,Sports,1904,0
+1422,Mixer,Home Appliances,3700,81
+1423,Yoga Mat,Sports,803,105
+1424,Notebook,Stationery,96,36
+1425,Chair,Furniture,3599,31
+1426,Yoga Mat,Sports,699,0
+1427,Football,Sports,998,150
+1428,Fan,Home Appliances,2701,28
+1429,Table,Furniture,9504,66
+1430,Football,Sports,897,29
+1431,Folder,Stationery,148,72
+1432,Bookshelf,Furniture,5941,79
+1433,Headphones,Electronics,2967,14
+1434,Bookshelf,Furniture,6127,93
+1435,Printer,Electronics,17202,100
+1436,Monitor,Electronics,14052,78
+1437,Mouse,Electronics,459,42
+1438,Kettle,Home Appliances,1958,105
+1439,Keyboard,Electronics,1376,126
+1440,Toaster,Home Appliances,2458,109
+1441,Mouse,Electronics,540,91
+1442,Kettle,Home Appliances,1668,0
+1443,Headphones,Electronics,2642,35
+1444,Monitor,Electronics,10560,148
+1445,Laptop,Electronics,47472,34
+1446,Dumbbell,Sports,1787,123
+1447,Bookshelf,Furniture,5216,84
+1448,Pen,Stationery,17,101
+1449,Fan,Home Appliances,1859,0
+1450,Cricket Bat,Sports,2093,51
+1451,Pen,Stationery,16,67
+1452,Chair,Furniture,4141,0
+1453,Football,Sports,725,117
+1454,Mixer,Home Appliances,4004,69
+1455,Folder,Stationery,143,53
+1456,Cricket Bat,Sports,2157,49
+1457,Fan,Home Appliances,2216,0
+1458,Marker,Stationery,72,64
+1459,Folder,Stationery,125,83
+1460,Fan,Home Appliances,2496,66
+1461,Laptop,Electronics,56254,0
+1462,Desk,Furniture,11051,12
+1463,Keyboard,Electronics,1202,102
+1464,Pen,Stationery,24,149
+1465,Bookshelf,Furniture,5208,87
+1466,Fan,Home Appliances,1922,111
+1467,Bookshelf,Furniture,5080,0
+1468,Desk,Furniture,10912,93
+1469,Kettle,Home Appliances,1974,68
+1470,Yoga Mat,Sports,682,0
+1471,Fan,Home Appliances,2351,113
+1472,Mouse,Electronics,430,10
+1473,Kettle,Home Appliances,1471,30
+1474,Mixer,Home Appliances,4395,144
+1475,Toaster,Home Appliances,2094,38
+1476,Keyboard,Electronics,1005,47
+1477,Bookshelf,Furniture,6152,55
+1478,Football,Sports,909,107
+1479,Mouse,Electronics,554,85
+1480,Keyboard,Electronics,1287,101
+1481,Notebook,Stationery,113,0
+1482,Monitor,Electronics,13587,117
+1483,Notebook,Stationery,93,0
+1484,Dumbbell,Sports,1488,146
+1485,Table,Furniture,9162,73
+1486,Notebook,Stationery,110,98
+1487,Monitor,Electronics,10825,103
+1488,Laptop,Electronics,62752,0
+1489,Kettle,Home Appliances,1800,40
+1490,Keyboard,Electronics,1196,80
+1491,Cricket Bat,Sports,1699,0
+1492,Pen,Stationery,20,122
+1493,Folder,Stationery,125,95
+1494,Cricket Bat,Sports,1753,11
+1495,Yoga Mat,Sports,833,40
+1496,Mixer,Home Appliances,4123,123
+1497,Pen,Stationery,24,77
+1498,Desk,Furniture,8723,0
+1499,Laptop,Electronics,55295,106
+1500,Monitor,Electronics,12772,65
+1501,Marker,Stationery,83,5
+1502,Headphones,Electronics,2662,0
+1503,Desk,Furniture,7772,77
+1504,Folder,Stationery,165,68
+1505,Pen,Stationery,18,0
+1506,Yoga Mat,Sports,804,0
+1507,Football,Sports,722,0
+1508,Desk,Furniture,9349,125
+1509,Marker,Stationery,86,102
+1510,Notebook,Stationery,85,0
+1511,Laptop,Electronics,59313,7
+1512,Desk,Furniture,10065,112
+1513,Cricket Bat,Sports,1502,38
+1514,Toaster,Home Appliances,1698,0
+1515,Desk,Furniture,11263,116
+1516,Cricket Bat,Sports,1585,101
+1517,Keyboard,Electronics,964,111
+1518,Toaster,Home Appliances,2299,142
+1519,Notebook,Stationery,99,125
+1520,Chair,Furniture,3540,81
+1521,Football,Sports,816,122
+1522,Monitor,Electronics,12589,115
+1523,Mixer,Home Appliances,3890,121
+1524,Folder,Stationery,134,87
+1525,Dumbbell,Sports,1364,100
+1526,Kettle,Home Appliances,1901,42
+1527,Cricket Bat,Sports,1643,124
+1528,Table,Furniture,7038,26
+1529,Toaster,Home Appliances,1935,13
+1530,Keyboard,Electronics,1383,41
+1531,Chair,Furniture,3930,30
+1532,Cricket Bat,Sports,1527,67
+1533,Marker,Stationery,89,143
+1534,Pen,Stationery,23,27
+1535,Monitor,Electronics,13435,29
+1536,Printer,Electronics,15658,27
+1537,Football,Sports,903,0
+1538,Mouse,Electronics,582,0
+1539,Folder,Stationery,166,26
+1540,Bookshelf,Furniture,5603,0
+1541,Desk,Furniture,11285,2
+1542,Desk,Furniture,8897,22
+1543,Marker,Stationery,87,63
+1544,Desk,Furniture,10591,0
+1545,Toaster,Home Appliances,2451,133
+1546,Notebook,Stationery,98,133
+1547,Laptop,Electronics,51443,43
+1548,Mixer,Home Appliances,4308,0
+1549,Chair,Furniture,4169,134
+1550,Folder,Stationery,144,142
+1551,Marker,Stationery,93,0
+1552,Pen,Stationery,22,53
+1553,Dumbbell,Sports,1726,104
+1554,Bookshelf,Furniture,5002,100
+1555,Bookshelf,Furniture,5313,80
+1556,Yoga Mat,Sports,772,0
+1557,Printer,Electronics,15555,78
+1558,Mixer,Home Appliances,4918,67
+1559,Yoga Mat,Sports,595,32
+1560,Kettle,Home Appliances,1749,0
+1561,Pen,Stationery,22,145
+1562,Cricket Bat,Sports,1692,147
+1563,Desk,Furniture,9575,84
+1564,Cricket Bat,Sports,2032,26
+1565,Desk,Furniture,10748,0
+1566,Monitor,Electronics,13865,115
+1567,Keyboard,Electronics,1285,144
+1568,Dumbbell,Sports,1838,109
+1569,Toaster,Home Appliances,2295,42
+1570,Table,Furniture,7951,132
+1571,Football,Sports,970,9
+1572,Bookshelf,Furniture,7012,0
+1573,Mixer,Home Appliances,3818,11
+1574,Cricket Bat,Sports,1525,96
+1575,Marker,Stationery,80,37
+1576,Dumbbell,Sports,1311,73
+1577,Table,Furniture,9021,32
+1578,Yoga Mat,Sports,579,0
+1579,Kettle,Home Appliances,1745,97
+1580,Fan,Home Appliances,2541,118
+1581,Toaster,Home Appliances,1805,23
+1582,Dumbbell,Sports,1528,87
+1583,Football,Sports,1065,72
+1584,Mouse,Electronics,541,80
+1585,Football,Sports,952,0
+1586,Football,Sports,1065,122
+1587,Football,Sports,763,47
+1588,Keyboard,Electronics,1338,149
+1589,Mixer,Home Appliances,5052,103
+1590,Football,Sports,897,88
+1591,Fan,Home Appliances,2222,82
+1592,Kettle,Home Appliances,1422,139
+1593,Bookshelf,Furniture,5146,23
+1594,Bookshelf,Furniture,7085,16
+1595,Yoga Mat,Sports,611,77
+1596,Mixer,Home Appliances,4176,83
+1597,Folder,Stationery,176,14
+1598,Table,Furniture,8807,127
+1599,Dumbbell,Sports,1888,82
+1600,Toaster,Home Appliances,1735,0
+1601,Chair,Furniture,3177,26
+1602,Table,Furniture,7375,22
+1603,Cricket Bat,Sports,2004,0
+1604,Cricket Bat,Sports,2003,109
+1605,Dumbbell,Sports,1307,75
+1606,Chair,Furniture,2884,70
+1607,Yoga Mat,Sports,795,90
+1608,Bookshelf,Furniture,4909,145
+1609,Keyboard,Electronics,1003,36
+1610,Yoga Mat,Sports,806,130
+1611,Marker,Stationery,84,116
+1612,Pen,Stationery,21,54
+1613,Kettle,Home Appliances,1371,1
+1614,Dumbbell,Sports,1283,0
+1615,Desk,Furniture,9712,126
+1616,Mixer,Home Appliances,5017,20
+1617,Football,Sports,1041,114
+1618,Keyboard,Electronics,1427,92
+1619,Fan,Home Appliances,2612,3
+1620,Monitor,Electronics,11378,3
+1621,Chair,Furniture,3862,92
+1622,Chair,Furniture,3943,57
+1623,Desk,Furniture,11276,0
+1624,Fan,Home Appliances,1847,102
+1625,Keyboard,Electronics,1233,142
+1626,Table,Furniture,6609,0
+1627,Mouse,Electronics,452,59
+1628,Yoga Mat,Sports,614,137
+1629,Yoga Mat,Sports,751,1
+1630,Mixer,Home Appliances,5137,105
+1631,Notebook,Stationery,107,93
+1632,Football,Sports,1038,72
+1633,Toaster,Home Appliances,1946,86
+1634,Printer,Electronics,16846,58
+1635,Mixer,Home Appliances,5251,85
+1636,Notebook,Stationery,105,0
+1637,Toaster,Home Appliances,2359,86
+1638,Pen,Stationery,17,88
+1639,Keyboard,Electronics,1209,19
+1640,Dumbbell,Sports,1769,149
+1641,Laptop,Electronics,65440,97
+1642,Notebook,Stationery,111,0
+1643,Mixer,Home Appliances,4143,17
+1644,Headphones,Electronics,2056,0
+1645,Toaster,Home Appliances,1760,60
+1646,Football,Sports,883,110
+1647,Football,Sports,842,7
+1648,Kettle,Home Appliances,1760,0
+1649,Printer,Electronics,16280,50
+1650,Cricket Bat,Sports,1899,108
+1651,Toaster,Home Appliances,1836,0
+1652,Laptop,Electronics,46809,132
+1653,Marker,Stationery,83,38
+1654,Desk,Furniture,8773,95
+1655,Printer,Electronics,15519,15
+1656,Chair,Furniture,3391,52
+1657,Chair,Furniture,3278,120
+1658,Yoga Mat,Sports,799,86
+1659,Yoga Mat,Sports,677,0
+1660,Mixer,Home Appliances,4493,58
+1661,Desk,Furniture,9971,85
+1662,Fan,Home Appliances,2208,2
+1663,Notebook,Stationery,83,0
+1664,Mouse,Electronics,458,150
+1665,Notebook,Stationery,119,73
+1666,Table,Furniture,9233,87
+1667,Cricket Bat,Sports,1569,0
+1668,Notebook,Stationery,81,98
+1669,Keyboard,Electronics,1409,62
+1670,Marker,Stationery,85,112
+1671,Laptop,Electronics,47178,49
+1672,Desk,Furniture,10239,110
+1673,Chair,Furniture,3868,138
+1674,Pen,Stationery,19,0
+1675,Pen,Stationery,23,126
+1676,Chair,Furniture,3899,17
+1677,Desk,Furniture,10455,131
+1678,Folder,Stationery,151,0
+1679,Folder,Stationery,163,69
+1680,Dumbbell,Sports,1688,10
+1681,Table,Furniture,9264,61
+1682,Fan,Home Appliances,2122,147
+1683,Bookshelf,Furniture,5411,0
+1684,Keyboard,Electronics,1173,150
+1685,Monitor,Electronics,12059,116
+1686,Toaster,Home Appliances,2024,82
+1687,Folder,Stationery,121,68
+1688,Keyboard,Electronics,1393,129
+1689,Football,Sports,1003,26
+1690,Laptop,Electronics,51925,86
+1691,Bookshelf,Furniture,5400,71
+1692,Table,Furniture,9595,140
+1693,Notebook,Stationery,111,89
+1694,Toaster,Home Appliances,2370,4
+1695,Fan,Home Appliances,2636,54
+1696,Fan,Home Appliances,2315,120
+1697,Kettle,Home Appliances,1899,49
+1698,Toaster,Home Appliances,1856,143
+1699,Keyboard,Electronics,1027,79
+1700,Monitor,Electronics,13490,87
+1701,Desk,Furniture,9218,138
+1702,Marker,Stationery,83,9
+1703,Table,Furniture,9527,146
+1704,Dumbbell,Sports,1907,101
+1705,Printer,Electronics,14319,85
+1706,Dumbbell,Sports,1689,44
+1707,Headphones,Electronics,2553,0
+1708,Dumbbell,Sports,1297,99
+1709,Pen,Stationery,18,18
+1710,Mixer,Home Appliances,4264,0
+1711,Folder,Stationery,143,34
+1712,Dumbbell,Sports,1586,0
+1713,Table,Furniture,9185,122
+1714,Bookshelf,Furniture,6210,118
+1715,Pen,Stationery,16,0
+1716,Monitor,Electronics,12503,85
+1717,Dumbbell,Sports,1575,24
+1718,Folder,Stationery,141,77
+1719,Fan,Home Appliances,2222,0
+1720,Dumbbell,Sports,1573,47
+1721,Football,Sports,862,62
+1722,Bookshelf,Furniture,6918,18
+1723,Desk,Furniture,9163,32
+1724,Notebook,Stationery,110,84
+1725,Toaster,Home Appliances,1818,12
+1726,Mixer,Home Appliances,3732,119
+1727,Kettle,Home Appliances,1867,102
+1728,Laptop,Electronics,49513,35
+1729,Folder,Stationery,149,0
+1730,Cricket Bat,Sports,1954,121
+1731,Pen,Stationery,17,0
+1732,Mouse,Electronics,459,101
+1733,Chair,Furniture,3740,0
+1734,Pen,Stationery,20,0
+1735,Headphones,Electronics,2532,13
+1736,Football,Sports,861,14
+1737,Football,Sports,738,52
+1738,Bookshelf,Furniture,6981,5
+1739,Mixer,Home Appliances,5381,50
+1740,Mouse,Electronics,592,0
+1741,Table,Furniture,6541,84
+1742,Pen,Stationery,21,102
+1743,Mixer,Home Appliances,4018,0
+1744,Pen,Stationery,16,4
+1745,Fan,Home Appliances,2262,0
+1746,Marker,Stationery,65,106
+1747,Folder,Stationery,179,0
+1748,Cricket Bat,Sports,1621,0
+1749,Folder,Stationery,161,35
+1750,Pen,Stationery,21,82
+1751,Mixer,Home Appliances,4203,150
+1752,Toaster,Home Appliances,2109,129
+1753,Football,Sports,804,32
+1754,Pen,Stationery,22,21
+1755,Mouse,Electronics,475,39
+1756,Fan,Home Appliances,2431,114
+1757,Pen,Stationery,18,11
+1758,Dumbbell,Sports,1695,7
+1759,Bookshelf,Furniture,5623,14
+1760,Table,Furniture,8346,83
+1761,Desk,Furniture,9993,0
+1762,Mixer,Home Appliances,5317,0
+1763,Table,Furniture,6802,0
+1764,Cricket Bat,Sports,1610,0
+1765,Kettle,Home Appliances,1472,109
+1766,Table,Furniture,7370,52
+1767,Folder,Stationery,125,102
+1768,Fan,Home Appliances,2273,111
+1769,Desk,Furniture,7675,22
+1770,Pen,Stationery,20,0
+1771,Toaster,Home Appliances,1937,144
+1772,Dumbbell,Sports,1326,0
+1773,Fan,Home Appliances,1982,4
+1774,Yoga Mat,Sports,698,102
+1775,Folder,Stationery,149,19
+1776,Mixer,Home Appliances,5386,0
+1777,Cricket Bat,Sports,1580,66
+1778,Folder,Stationery,158,15
+1779,Toaster,Home Appliances,2298,9
+1780,Notebook,Stationery,108,67
+1781,Dumbbell,Sports,1884,0
+1782,Table,Furniture,6439,99
+1783,Mixer,Home Appliances,4533,109
+1784,Desk,Furniture,8561,137
+1785,Kettle,Home Appliances,1859,23
+1786,Headphones,Electronics,2573,37
+1787,Pen,Stationery,23,79
+1788,Mouse,Electronics,563,0
+1789,Headphones,Electronics,2418,74
+1790,Fan,Home Appliances,2002,35
+1791,Desk,Furniture,8292,116
+1792,Cricket Bat,Sports,1574,0
+1793,Table,Furniture,7230,105
+1794,Mixer,Home Appliances,5163,0
+1795,Notebook,Stationery,95,88
+1796,Printer,Electronics,13409,26
+1797,Laptop,Electronics,49854,150
+1798,Laptop,Electronics,48644,97
+1799,Yoga Mat,Sports,821,87
+1800,Dumbbell,Sports,1495,88
+1801,Pen,Stationery,24,97
+1802,Football,Sports,1071,26
+1803,Monitor,Electronics,13779,36
+1804,Printer,Electronics,12737,64
+1805,Folder,Stationery,157,122
+1806,Dumbbell,Sports,1703,0
+1807,Notebook,Stationery,105,84
+1808,Fan,Home Appliances,2398,21
+1809,Folder,Stationery,176,122
+1810,Headphones,Electronics,2385,37
+1811,Football,Sports,766,78
+1812,Dumbbell,Sports,1388,30
+1813,Fan,Home Appliances,2064,0
+1814,Laptop,Electronics,53568,42
+1815,Folder,Stationery,166,66
+1816,Mixer,Home Appliances,4798,126
+1817,Headphones,Electronics,2333,148
+1818,Football,Sports,952,98
+1819,Dumbbell,Sports,1797,30
+1820,Notebook,Stationery,84,49
+1821,Printer,Electronics,14206,98
+1822,Football,Sports,832,49
+1823,Toaster,Home Appliances,1949,33
+1824,Cricket Bat,Sports,1517,0
+1825,Kettle,Home Appliances,1458,57
+1826,Toaster,Home Appliances,1804,9
+1827,Yoga Mat,Sports,646,32
+1828,Folder,Stationery,158,75
+1829,Mixer,Home Appliances,5366,54
+1830,Chair,Furniture,4092,125
+1831,Kettle,Home Appliances,2029,41
+1832,Printer,Electronics,14354,122
+1833,Folder,Stationery,143,73
+1834,Pen,Stationery,22,25
+1835,Bookshelf,Furniture,6605,14
+1836,Folder,Stationery,159,114
+1837,Kettle,Home Appliances,1970,51
+1838,Keyboard,Electronics,1308,38
+1839,Toaster,Home Appliances,2251,0
+1840,Laptop,Electronics,51823,14
+1841,Printer,Electronics,15901,39
+1842,Fan,Home Appliances,1871,126
+1843,Pen,Stationery,21,23
+1844,Toaster,Home Appliances,1911,95
+1845,Laptop,Electronics,46566,0
+1846,Cricket Bat,Sports,1457,147
+1847,Kettle,Home Appliances,1832,0
+1848,Cricket Bat,Sports,1716,112
+1849,Pen,Stationery,17,0
+1850,Cricket Bat,Sports,1732,101
+1851,Dumbbell,Sports,1321,138
+1852,Mouse,Electronics,593,47
+1853,Cricket Bat,Sports,1444,81
+1854,Laptop,Electronics,46834,42
+1855,Printer,Electronics,13541,22
+1856,Printer,Electronics,13791,44
+1857,Mixer,Home Appliances,4047,0
+1858,Yoga Mat,Sports,745,148
+1859,Kettle,Home Appliances,1715,91
+1860,Cricket Bat,Sports,1935,12
+1861,Chair,Furniture,3063,56
+1862,Table,Furniture,8294,109
+1863,Printer,Electronics,13530,42
+1864,Toaster,Home Appliances,1750,109
+1865,Table,Furniture,6626,50
+1866,Pen,Stationery,19,0
+1867,Toaster,Home Appliances,1702,20
+1868,Notebook,Stationery,101,105
+1869,Keyboard,Electronics,1267,86
+1870,Pen,Stationery,23,3
+1871,Monitor,Electronics,14302,27
+1872,Mouse,Electronics,505,126
+1873,Printer,Electronics,14093,73
+1874,Yoga Mat,Sports,730,44
+1875,Folder,Stationery,131,137
+1876,Dumbbell,Sports,1585,0
+1877,Headphones,Electronics,2514,0
+1878,Table,Furniture,7612,14
+1879,Pen,Stationery,21,118
+1880,Desk,Furniture,11348,129
+1881,Marker,Stationery,94,59
+1882,Notebook,Stationery,118,81
+1883,Headphones,Electronics,2079,24
+1884,Chair,Furniture,2918,127
+1885,Monitor,Electronics,12850,35
+1886,Toaster,Home Appliances,2113,137
+1887,Monitor,Electronics,9667,2
+1888,Kettle,Home Appliances,1526,136
+1889,Football,Sports,939,135
+1890,Table,Furniture,6640,132
+1891,Notebook,Stationery,97,96
+1892,Keyboard,Electronics,1399,139
+1893,Keyboard,Electronics,1104,55
+1894,Headphones,Electronics,2631,79
+1895,Football,Sports,1057,125
+1896,Keyboard,Electronics,963,77
+1897,Notebook,Stationery,80,48
+1898,Kettle,Home Appliances,1366,51
+1899,Printer,Electronics,15086,0
+1900,Monitor,Electronics,9633,65
+1901,Desk,Furniture,9102,110
+1902,Bookshelf,Furniture,5061,113
+1903,Table,Furniture,7532,92
+1904,Chair,Furniture,3065,0
+1905,Toaster,Home Appliances,2305,42
+1906,Desk,Furniture,11247,31
+1907,Toaster,Home Appliances,2142,33
+1908,Folder,Stationery,150,100
+1909,Chair,Furniture,4141,33
+1910,Bookshelf,Furniture,6000,61
+1911,Headphones,Electronics,2830,3
+1912,Toaster,Home Appliances,1923,110
+1913,Table,Furniture,8734,72
+1914,Keyboard,Electronics,1437,110
+1915,Desk,Furniture,10285,129
+1916,Cricket Bat,Sports,1576,39
+1917,Chair,Furniture,2985,0
+1918,Table,Furniture,7764,24
+1919,Monitor,Electronics,11555,60
+1920,Bookshelf,Furniture,5823,0
+1921,Mixer,Home Appliances,4148,72
+1922,Folder,Stationery,135,47
+1923,Laptop,Electronics,45147,55
+1924,Folder,Stationery,137,111
+1925,Bookshelf,Furniture,7076,78
+1926,Laptop,Electronics,58717,34
+1927,Marker,Stationery,88,136
+1928,Yoga Mat,Sports,627,150
+1929,Mixer,Home Appliances,5197,0
+1930,Football,Sports,735,49
+1931,Desk,Furniture,11117,0
+1932,Yoga Mat,Sports,644,52
+1933,Cricket Bat,Sports,1472,141
+1934,Marker,Stationery,93,31
+1935,Mixer,Home Appliances,4469,129
+1936,Mouse,Electronics,520,34
+1937,Notebook,Stationery,118,0
+1938,Desk,Furniture,9481,132
+1939,Mouse,Electronics,488,144
+1940,Toaster,Home Appliances,2190,1
+1941,Table,Furniture,8295,0
+1942,Dumbbell,Sports,1602,67
+1943,Pen,Stationery,18,31
+1944,Table,Furniture,6546,11
+1945,Bookshelf,Furniture,7025,14
+1946,Table,Furniture,8111,0
+1947,Marker,Stationery,74,141
+1948,Pen,Stationery,19,84
+1949,Headphones,Electronics,2816,57
+1950,Pen,Stationery,18,0
+1951,Football,Sports,980,66
+1952,Cricket Bat,Sports,2028,69
+1953,Desk,Furniture,8191,112
+1954,Pen,Stationery,23,0
+1955,Desk,Furniture,8303,49
+1956,Dumbbell,Sports,1884,73
+1957,Keyboard,Electronics,1038,0
+1958,Fan,Home Appliances,1904,0
+1959,Desk,Furniture,11055,26
+1960,Cricket Bat,Sports,1963,26
+1961,Toaster,Home Appliances,1697,12
+1962,Table,Furniture,8864,4
+1963,Laptop,Electronics,55932,22
+1964,Table,Furniture,7937,114
+1965,Bookshelf,Furniture,5596,0
+1966,Printer,Electronics,16152,32
+1967,Laptop,Electronics,46262,131
+1968,Fan,Home Appliances,1841,59
+1969,Toaster,Home Appliances,1804,58
+1970,Mixer,Home Appliances,4485,58
+1971,Keyboard,Electronics,1132,31
+1972,Notebook,Stationery,116,46
+1973,Kettle,Home Appliances,1768,39
+1974,Marker,Stationery,75,0
+1975,Kettle,Home Appliances,1994,20
+1976,Mouse,Electronics,556,0
+1977,Desk,Furniture,9297,123
+1978,Laptop,Electronics,56713,72
+1979,Chair,Furniture,3252,0
+1980,Kettle,Home Appliances,1577,106
+1981,Yoga Mat,Sports,599,63
+1982,Toaster,Home Appliances,2141,127
+1983,Cricket Bat,Sports,1717,108
+1984,Cricket Bat,Sports,1946,1
+1985,Chair,Furniture,3307,35
+1986,Laptop,Electronics,64050,36
+1987,Folder,Stationery,129,108
+1988,Table,Furniture,9049,0
+1989,Chair,Furniture,4147,97
+1990,Headphones,Electronics,2965,28
+1991,Football,Sports,892,41
+1992,Mouse,Electronics,473,0
+1993,Laptop,Electronics,56522,39
+1994,Desk,Furniture,10426,77
+1995,Toaster,Home Appliances,2287,4
+1996,Notebook,Stationery,86,9
+1997,Cricket Bat,Sports,1802,0
+1998,Toaster,Home Appliances,2145,147
+1999,Yoga Mat,Sports,759,41
+2000,Notebook,Stationery,101,33
