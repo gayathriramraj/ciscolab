@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventory Management</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#18283a;font:16px system-ui,sans-serif}main{max-width:800px;margin:32px auto;padding:0 16px}header,section{border-radius:12px;padding:24px;margin-bottom:18px}header{background:#173453;color:white}header h1{margin:0 0 8px}header p{margin:6px 0}section{background:white;border:1px solid #dbe3ec}h2{margin-top:0}label{display:block;font-weight:600;margin:10px 0 4px}input{width:100%;padding:10px;border:1px solid #a9b8c9;border-radius:6px;font:inherit}button{margin-top:14px;background:#173453;color:white;border:0;padding:10px 20px;border-radius:6px;font:inherit;cursor:pointer}table{width:100%;border-collapse:collapse}th,td{padding:10px;text-align:left;border-bottom:1px solid #dbe3ec}.ok{color:#167047;font-weight:600}.out,.errorlist{color:#b42318;font-weight:600}code{overflow-wrap:anywhere}.small{font-size:13px;color:#dbeafe}
+</style>
+</head>
+<body><main>
+<header><h1>Inventory Management</h1><p>Inventory Lab v1 · Django + SQLite + Docker</p><p class="small">Container hostname: <code>{{ hostname }}</code></p></header>
+<section><h2>Add product</h2><form method="post">{% csrf_token %}
+{{ form.as_p }}<button type="submit">Add product</button></form></section>
+<section><h2>Current inventory</h2><table><thead><tr><th>Product</th><th>Quantity</th><th>Status</th></tr></thead><tbody>
+{% for product in products %}<tr><td>{{ product.name }}</td><td>{{ product.quantity }}</td><td>{% if product.quantity > 0 %}<span class="ok">In stock</span>{% else %}<span class="out">Out of stock</span>{% endif %}</td></tr>
+{% empty %}<tr><td colspan="3">No products yet. Add your first product.</td></tr>{% endfor %}
+</tbody></table></section>
+</main></body></html>
