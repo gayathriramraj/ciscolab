@@ -1,3 +1,0 @@
-<!doctype html><title>Employee Directory</title><style>body{font:18px system-ui;margin:10%;color:#153c53}input,button{font:inherit;padding:.5em}button{background:teal;color:white}pre{background:#eef6f7;padding:1em}</style>
-<h1>Employee Directory</h1><p>Training records only</p><form><input value="Mira" aria-label="Employee name"><button>Search</button></form><pre></pre>
-<script>document.querySelector('form').onsubmit=async e=>{e.preventDefault();let r=await fetch('/search?q='+encodeURIComponent(document.querySelector('input').value));document.querySelector('pre').textContent='HTTP '+r.status+'\n'+JSON.stringify(await r.json(),null,2)}</script>
